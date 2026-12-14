@@ -1,0 +1,1484 @@
+DSA Master Sheet																			
+"Sr 
+No."	"Sub
+Sr No."	Topic	Subtopic	Problem Name	Link	Difficulty	Status	Notes	Revisit	URL									
+PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES																			
+1	1	Arrays	Array Basics	Find Element at a Given Index	Link	1	Not Attempted		Not Attempted	https://www.geeksforgeeks.org/problems/c-array-print-an-element-set-25933/1								?????	
+2	2			Min and Max in Array	Link	1	Tried (couldn't think of logic)		Revisit	https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1								?????	
+3	3			Sum of Array	Link	1	Logic Done (couldn't code)		Can Revisit 	https://www.geeksforgeeks.org/problems/sum-of-array2326/1								?????	
+4	4			Sum of Digits	Link	1	Code Done (but has error)		No Revisit Required	https://www.geeksforgeeks.org/problems/sum-of-digits1742/1								?????	
+5	5			Check If Array is Sorted	Link	1	Done 			https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1								?????	
+6	6			Alternates In Array	Link	1	Done 			https://www.geeksforgeeks.org/problems/print-alternate-elements-of-an-array/0									
+7	7		Core Manipulations	Remove Duplicates from Array	Link	2				https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/									
+8	8			Second Largest in Array	Link	2				https://www.geeksforgeeks.org/problems/second-largest3735/1									
+9	9			Reverse an Array	Link	2				https://www.geeksforgeeks.org/problems/reverse-an-array/1									
+10	10			Missing Number	Link	2				https://leetcode.com/problems/missing-number/description/									
+11	11			Segregate 0s and 1s	Link	2				https://www.geeksforgeeks.org/problems/segregate-0s-and-1s5106/1									
+12	12			Maximum Consecutive Ones	Link	2				https://leetcode.com/problems/max-consecutive-ones/description/									
+13	13			Palindromic Array	Link	2				https://www.geeksforgeeks.org/problems/palindromic-array-1587115620/1									
+14	14			Move Zeroes to End	Link	2				https://leetcode.com/problems/move-zeroes/description/									
+15	15			Sort array with 0's 1's and 2's (Dutch Flag)	Link	2				https://leetcode.com/problems/sort-colors/									
+16	16		Intermediate Problems	Equilibrium Point	Link	3				https://www.geeksforgeeks.org/problems/equilibrium-point-1587115620/1									
+17	17			Reverse Integer	Link	3				https://leetcode.com/problems/reverse-integer/description/									
+18	18			Leaders in Array	Link	3				https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1?itm_source=geeksforgeeks&itm_medium=article&itm_campaign=practice_card									
+19	19			Increasing Array	Link	3				https://cses.fi/problemset/task/1094									
+20	20			Rearrange Array Elements by Sign	Link	3				https://leetcode.com/problems/rearrange-array-elements-by-sign/									
+21	21			Rotate Array by One	Link	3				https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1									
+22	22			Majority Element I (Boyer - Moore)	Link	3				https://leetcode.com/problems/majority-element/									
+23	23		Advanced Problems	Rotate Array by K steps	Link	4				https://leetcode.com/problems/rotate-array/									
+24	24			Wiggle Sort II	Link	4				https://leetcode.com/problems/wiggle-sort-ii/description/									
+25	25			Majority Element II	Link	4				https://leetcode.com/problems/majority-element-ii/									
+26	26			Best Time to Buy and Sell Stock	Link	4				https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/									
+27	27			Next Permutation	Link	4				https://leetcode.com/problems/next-permutation/									
+28	28			Maximum Value Of Expression	Link	4				https://www.geeksforgeeks.org/problems/maximum-value-of-expression2515/1									
+29	29			First Missing Positive	Link	5				https://leetcode.com/problems/first-missing-positive/									
+30	1	2D Arrays	Matrix Basics	Sum of elements in a matrix	Link	2				https://www.geeksforgeeks.org/problems/sum-of-elements-in-a-matrix2000/1									
+31	2			Count Number Of Zeroes	Link	2				https://www.geeksforgeeks.org/problems/count-zeros-in-a-sorted-matrix/1									
+32	3			Count Negative Numbers in a matrix	Link	2				https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/									
+33	4			Matrix Diagonal Sum	Link	2				https://leetcode.com/problems/matrix-diagonal-sum/									
+34	5		Matrix Operations	Addition of Two Square Matrix	Link	3				https://www.geeksforgeeks.org/problems/addition-of-two-square-matrices4916/1									
+35	6			Multiply Matrices	Link	3				https://www.geeksforgeeks.org/problems/multiply-matrices/1									
+36	7			Transpose Matrix	Link	3				https://leetcode.com/problems/transpose-matrix/									
+37	8		Advanced Matrix	Spiral Matrix	Link	4				https://leetcode.com/problems/spiral-matrix/									
+38	9			ZigZag Matrix	Link	4				https://www.geeksforgeeks.org/problems/print-matrix-in-zig-zag-fashion--122748/1									
+39	10			Rotate Matrix (90°)	Link	4				https://leetcode.com/problems/rotate-image/									
+40	11			Determine Whether matrix can be obtained by rotation	Link	4				https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/									
+41	12			Set Matrix Zeroes	Link	5				https://leetcode.com/problems/set-matrix-zeroes/									
+42	1	Basic Maths	Number Theory Basics	Check if a number is Armstrong	Link	1				https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1									
+43	2			Print all Divisors of a Number	Link	1				https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1									
+44	3			Check if a number is Prime	Link	1				https://www.geeksforgeeks.org/problems/prime-number2314/1									
+45	4			GCD / HCF of 2 numbers	Link	1				https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1									
+46	5			Prime Factorisation of a Number	Link	2				https://www.geeksforgeeks.org/problems/largest-prime-factor2601/1									
+47	6			Count Primes in range L to R	Link	3				https://www.geeksforgeeks.org/problems/count-primes-in-range1604/1									
+48	1	Strings	String Fundamentals	Maximum Occuring Character	Link	1				https://www.geeksforgeeks.org/problems/maximum-occuring-character-1587115620/1									
+49	2			Remove Spaces	Link	1				https://www.geeksforgeeks.org/problems/remove-spaces0128/1									
+50	3			Print first letter of every word in the string	Link	2				https://www.geeksforgeeks.org/problems/print-first-letter-of-every-word-in-the-string3632/1									
+51	4			Remove Consecutive Characters	Link	2				https://www.geeksforgeeks.org/problems/consecutive-elements2306/1									
+52	5			Valid Palindrome	Link	2				https://leetcode.com/problems/valid-palindrome/description/									
+53	6			Valid Anagram	Link	2				https://leetcode.com/problems/valid-anagram/									
+54	7			Isomorphic Strings	Link	2				https://leetcode.com/problems/isomorphic-strings/									
+55	8		String Manipulation	Delete Characters To Make Fancy String	Link	3				https://leetcode.com/problems/delete-characters-to-make-fancy-string/description/									
+56	9			Reverse Words in a String	Link	3				https://leetcode.com/problems/reverse-words-in-a-string/									
+57	10			String to integer (atoi)	Link	3				https://leetcode.com/problems/string-to-integer-atoi/									
+58	11			Roman to integer	Link	3				https://leetcode.com/problems/roman-to-integer/description/									
+59	12			Rotate String	Link	3				https://leetcode.com/problems/rotate-string/description/									
+60	13			Longest common prefix	Link	3				https://leetcode.com/problems/longest-common-prefix/description/									
+61	14		Advanced Problems	Longest palindromic substring	Link	4				https://leetcode.com/problems/longest-palindromic-substring/									
+62	15			Multiply Two Strings	Link	4				https://www.geeksforgeeks.org/problems/multiply-two-strings/1									
+63	16			Maximum Nesting Depth of the Parentheses	Link	4				https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/									
+64	17			Beauty Of All substrings	Link	4				https://leetcode.com/problems/sum-of-beauty-of-all-substrings/									
+PHASE 2 : SEARCHING ALGORITHM																			
+65	1	Binary Search	BS on 1D Array Basics	Search X in sorted array	Link	2				https://leetcode.com/problems/binary-search/description/									
+66	2			Lower Bound	Link	2				https://www.geeksforgeeks.org/problems/implement-lower-bound/1									
+67	3			Upper Bound	Link	2				https://www.geeksforgeeks.org/problems/implement-upper-bound/1									
+68	4			Search insert position	Link	2				https://leetcode.com/problems/search-insert-position/									
+69	5			Floor In Sorted Array	Link	2				https://www.geeksforgeeks.org/problems/floor-in-a-sorted-array-1587115620/1									
+70	6			Ceil In Sorted Array	Link	2				https://www.geeksforgeeks.org/problems/ceil-in-a-sorted-array/1									
+71	7			Guess Number Higher or Lower API	Link	2				https://leetcode.com/problems/guess-number-higher-or-lower/description/									
+72	8			First 1 in a Sorted Binary Array	Link	2				https://www.geeksforgeeks.org/problems/index-of-first-1-in-a-sorted-array-of-0s-and-1s4048/1									
+73	9			Kth Missing Positive Number	Link	2				https://leetcode.com/problems/kth-missing-positive-number/description/									
+74	10			Find minimum in Rotated Sorted Array	Link	2				https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/									
+75	11		BS on 1D Array Intermediate	First and last occurrence	Link	3				https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/description/									
+76	12			Search in rotated sorted array-I	Link	3				https://leetcode.com/problems/search-in-rotated-sorted-array/									
+77	13			Search in rotated sorted array-II	Link	3				https://leetcode.com/problems/search-in-rotated-sorted-array-ii/									
+78	14			Single element in a Sorted Array	Link	3				https://leetcode.com/problems/single-element-in-a-sorted-array/									
+79	15			Find kth Rotation	Link	3				https://www.geeksforgeeks.org/problems/rotation4723/1									
+80	16			Find Peak Element	Link	3				https://leetcode.com/problems/find-peak-element/									
+81	17		BS on 2D Arrays	Count Negative Numbers in a Sorted Matrix	Link	2				https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/description/									
+82	18			Find row with maximum 1's	Link	2				https://leetcode.com/problems/row-with-maximum-ones/description/									
+83	19			Search a 2D Matrix I	Link	2				https://leetcode.com/problems/search-a-2d-matrix/description/									
+84	20			Search a 2D Matrix  II	Link	3				https://leetcode.com/problems/search-a-2d-matrix-ii/description/									
+85	21			Find Peak Element - II	Link	4				https://leetcode.com/problems/find-a-peak-element-ii/description/									
+86	22			Median in a row-wise sorted Matrix	Link	4				https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1									
+87	23		BS on Answer	Sqrt (x)	Link	2				https://leetcode.com/problems/sqrtx/									
+88	24			Valid Perfect Square	Link	2				https://leetcode.com/problems/valid-perfect-square/description/									
+89	25			Find Nth root of a number	Link	3				https://www.geeksforgeeks.org/problems/find-nth-root-of-m5843/1									
+90	26			Koko eating bananas	Link	3				https://leetcode.com/problems/koko-eating-bananas/									
+91	27			Find the Smallest Divisor Given a Threshold	Link	3				https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/									
+92	28			Minimum Speed to Arrive on Time	Link	3				https://leetcode.com/problems/minimum-speed-to-arrive-on-time/									
+93	29			Minimum days to make M bouquets	Link	3				https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/									
+94	30			Capacity to Ship Packages Within D Days	Link	3				https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/									
+95	31			Book Allocation Problem	Link	3				https://www.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1									
+96	32			Split Array Largest Sum	Link	4				https://leetcode.com/problems/split-array-largest-sum/									
+97	33			Painter's Partition Problem	Link	4				https://www.geeksforgeeks.org/problems/the-painters-partition-problem1535/1									
+98	34			K-th element of two sorted Arrays	Link	4				https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1									
+99	35			Aggressive Cows	Link	5				https://www.geeksforgeeks.org/problems/aggressive-cows/0									
+100	36			Minimize Max Distance to Gas Station	Link	5				https://www.geeksforgeeks.org/problems/minimize-max-distance-to-gas-station/1									
+101	37			Median of Two Sorted Arrays	Link	5				https://leetcode.com/problems/median-of-two-sorted-arrays/description/									
+PHASE 3 : ALGORITHMIC THINKING																			
+102	1	Recursion	Introduction to Recursion	Print 1 to N without using loops	Link	1				https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1									
+103	2			Print N to 1 without loop	Link	1				#'DSA Sheet Final'!A1									
+104	3			Sum of first N numbers	Link	1				https://www.geeksforgeeks.org/problems/sum-of-series2811/1									
+105	4			Factorial of a given number	Link	1				https://www.geeksforgeeks.org/problems/factorial5739/1									
+106	5			Fibonacci Number	Link	1				https://leetcode.com/problems/fibonacci-number/									
+107	6		Recursion on Arrays & Math	Reverse an array	Link	2				https://www.geeksforgeeks.org/problems/reverse-an-array/1									
+108	7			"Pow(x, n)"	Link	2				https://leetcode.com/problems/powx-n/									
+109	8			Count Good Numbers	Link	2				https://leetcode.com/problems/count-good-numbers/									
+110	9			Recursive Implementation of atoi()	Link	3				https://www.geeksforgeeks.org/problems/implement-atoi/1									
+111	10		Recursion On strings	Generate Binary Strings Without Consecutive 1s	Link	3				https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/									
+112	1	Sorting	Sorting Fundamentals	Linear Search	Link	1				https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1									
+113	2			Sort An Array (Implement Merge / Quick Sort)	Link	2				https://leetcode.com/problems/sort-an-array/description/									
+114	3			Sort Array By Parity	Link	2				https://leetcode.com/problems/sort-array-by-parity-ii/description/?envType=problem-list-v2&envId=sorting									
+115	4			Maximum Gap	Link	3				https://leetcode.com/problems/maximum-gap/description/?envType=problem-list-v2&envId=sorting									
+116	5		Custom Comparator Sorting	Sort Elements by Decreasing Frequency	Link	3				https://www.geeksforgeeks.org/problems/sorting-elements-of-an-array-by-frequency-1587115621/1									
+117	6			Reorder Data In Log Files	Link	4				https://leetcode.com/problems/reorder-data-in-log-files/description/?envType=problem-list-v2&envId=sorting									
+118	7		Advanced Sorting	Merge Intervals	Link	3				https://leetcode.com/problems/merge-intervals/description/									
+119	8			Count Inversions (Merge Sort)	Link	5				https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1									
+120	9			Reverse Pairs (Merge Sort)	Link	5				https://leetcode.com/problems/reverse-pairs/									
+PHASE 4 : OBJECT ORIENTED CONCEPTS																			
+121	1	OOPS	OOPS Fundamentals	"Classes, Objects & Constructors"		1													
+122	2			Inheritance & Polymorphism		2													
+123	3			Encapsulation & Abstraction		2													
+124	4			Interfaces & Abstract Classes		3													
+125	5		Design Patterns	Singleton Pattern		3													
+126	6			Factory Pattern		4													
+PHASE 5 : ADVANCED LINEAR DATA STRUCTURES																			
+127	1	Linkedlist	Foundation	Array to Linked List	Link	1				https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1									
+128	2			Count Nodes / Find Length of Linked List	Link	1				https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1									
+129	3			Search in a Linked List	Link	1				https://www.geeksforgeeks.org/problems/search-in-linked-list-1664434326/1									
+130	4		Insertion and Deletion	Insert Node at Head / Tail	Link	2				https://www.hackerrank.com/challenges/insert-a-node-at-the-tail-of-a-linked-list/problem									
+131	5			Insert in Middle of Linked List	Link	2				https://www.geeksforgeeks.org/problems/insert-in-middle-of-linked-list/1									
+132	6			Remove Linked List Elements (By Value)	Link	2				https://leetcode.com/problems/remove-linked-list-elements/									
+133	7			Remove Duplicates from Sorted List	Link	2				https://leetcode.com/problems/remove-duplicates-from-sorted-list/									
+134	8			Delete Node in a Linked List (Given only node ref)	Link	3				https://leetcode.com/problems/delete-node-in-a-linked-list/									
+135	9			Remove Duplicates from Unsorted List	Link	3				https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/									
+136	10			Delete the Middle Node of a Linked List	Link	3				https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/									
+137	11		Fast and Slow Pointer	Middle of the Linked List	Link	2				https://leetcode.com/problems/middle-of-the-linked-list/									
+138	12			Linked List Cycle	Link	2				https://leetcode.com/problems/linked-list-cycle/									
+139	13			Intersection of Two Linked Lists	Link	2				https://leetcode.com/problems/intersection-of-two-linked-lists/									
+140	14			Length of Loop in Linked List	Link	3				https://www.geeksforgeeks.org/problems/find-length-of-loop/1									
+141	15			Linked List Cycle II (Find Starting Point)	Link	3				https://leetcode.com/problems/linked-list-cycle-ii/									
+142	16			Remove Loop in Linked List	Link	3				https://www.geeksforgeeks.org/problems/remove-loop-in-linked-list/1									
+143	17			Remove Nth Node From End of List	Link	3				https://leetcode.com/problems/remove-nth-node-from-end-of-list/									
+144	18		Reversals and Rotations	Reverse a Linked List (Iterative & Recursive)	Link	2				https://leetcode.com/problems/reverse-linked-list/									
+145	19			Palindrome Linked List	Link	2				https://leetcode.com/problems/palindrome-linked-list/									
+146	20			Swap Nodes in Pairs	Link	3				https://leetcode.com/problems/swap-nodes-in-pairs/									
+147	21			Odd Even Linked List (By Index)	Link	3				https://leetcode.com/problems/odd-even-linked-list/									
+148	22			Reorder List	Link	4				https://leetcode.com/problems/reorder-list/									
+149	23			Rotate List	Link	4				https://leetcode.com/problems/rotate-list/									
+150	24		Math in Linked List	Add One to a Number Represented by LL	Link	3				https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1									
+151	25			Add Two Numbers (Reverse Order)	Link	3				https://leetcode.com/problems/add-two-numbers/									
+152	26			Add Two Numbers II (Forward Order)	Link	4				https://leetcode.com/problems/add-two-numbers-ii/									
+153	27		"Sorting, Merging & Segregating"	Merge Two Sorted Lists	Link	2				https://leetcode.com/problems/merge-two-sorted-lists/									
+154	28			"Sort a Linked List of 0s, 1s, and 2s"	Link	3				https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1									
+155	29			Segregate Even and Odd Nodes (By Value)	Link	3				https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1									
+156	30			Partition List	Link	4				https://leetcode.com/problems/partition-list/									
+157	31			Insertion Sort List	Link	4				https://leetcode.com/problems/insertion-sort-list/									
+158	32			Sort List (Merge Sort on LL)	Link	5				https://leetcode.com/problems/sort-list/									
+159	33		Doubly Linked Lists (DLL)	Array to Doubly Linked List	Link	1				https://www.geeksforgeeks.org/problems/create-a-doubly-linked-list-from-a-given-array/1									
+160	34			Insert/Delete in a Doubly Linked List		2													
+161	35			Reverse a Doubly Linked List	Link	2				https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1									
+162	36			Remove Duplicates from Sorted DLL	Link	2				https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1									
+163	37			Insert in Sorted way in a Sorted DLL	Link	3				https://www.geeksforgeeks.org/problems/insert-in-sorted-way-in-a-sorted-dll/1									
+164	38			Delete all occurrences of a key in DLL	Link	3				https://www.geeksforgeeks.org/problems/delete-all-occurrences-of-a-given-key-in-a-doubly-linked-list/1									
+165	39			Find Pairs with Given Sum in a DLL	Link	3				https://www.geeksforgeeks.org/problems/find-pairs-with-given-sum-in-doubly-linked-list/1									
+166	40		Advanced Problems	Copy List with Random Pointer (Clone LL)	Link	4				https://leetcode.com/problems/copy-list-with-random-pointer/									
+167	41			Flattening a Linked List	Link	4				https://www.geeksforgeeks.org/problems/flattening-a-linked-list/1									
+168	42			Reverse Linked List in Groups of Size K	Link	5				https://leetcode.com/problems/reverse-nodes-in-k-group/									
+169	43			Reverse Alternate K Nodes	Link	5				https://leetcode.com/problems/reverse-nodes-in-k-group/description/									
+170	1	Stacks	Core Implementation	Implement Stack using Arrays	Link	1				https://www.geeksforgeeks.org/problems/implement-stack-using-array/1									
+171	2			Implement Stack using Linked List	Link	1				https://www.geeksforgeeks.org/problems/implement-stack-using-linked-list/1									
+172	3		Parentheses & String Parsing	Valid Parentheses	Link	2				https://leetcode.com/problems/valid-parentheses/									
+173	4			Remove Outermost Parentheses	Link	2				https://leetcode.com/problems/remove-outermost-parentheses/									
+174	5			Remove All Adjacent Duplicates In String	Link	2				https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/									
+175	6			Minimum Add to Make Parentheses Valid	Link	2				https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/									
+176	7			Minimum Remove to Make Valid Parentheses	Link	3				https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/									
+177	8			Evaluate Reverse Polish Notation	Link	3				https://leetcode.com/problems/evaluate-reverse-polish-notation/									
+178	9		Recursion Based Stack Problems	Sort a Stack Using Recursion	Link	3				https://www.geeksforgeeks.org/problems/sort-a-stack/1									
+179	10			Reverse a Stack (Using Recursion)	Link	3				https://www.geeksforgeeks.org/problems/reverse-a-stack/1									
+180	11		Expression Conversions	Infix to Postfix Conversion	Link	2				https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1									
+181	12			Prefix to Infix Conversion	Link	2				https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1									
+182	13			Postfix to Prefix Conversion	Link	2				https://www.geeksforgeeks.org/problems/postfix-to-prefix-conversion/1									
+183	14			Infix to Prefix Conversion	Link	3				https://www.geeksforgeeks.org/problems/infix-to-prefix-notation/1									
+184	15		The Monotonic Stack Pattern	Next Greater Element I	Link	2				https://leetcode.com/problems/next-greater-element-i/									
+185	16			Next Smaller Element / Help Classmates	Link	3				https://www.geeksforgeeks.org/problems/help-classmates--141631/1									
+186	17			Next Greater Element II (Circular Array)	Link	3				https://leetcode.com/problems/next-greater-element-ii/									
+187	18			Stock Span Problem	Link	3				https://leetcode.com/problems/online-stock-span/									
+188	19			Number of Greater Elements to the Right	Link	3				https://www.geeksforgeeks.org/problems/number-of-nges-to-the-right/1									
+189	20			Asteroid Collision	Link	3				https://leetcode.com/problems/asteroid-collision/									
+190	21			Remove K Digits	Link	4				https://leetcode.com/problems/remove-k-digits/									
+191	22			Remove Duplicate Letters	Link	4				https://leetcode.com/problems/remove-duplicate-letters/									
+192	23		Advanced Monotonic Stack & Applications	Largest Rectangle in Histogram	Link	4				https://leetcode.com/problems/largest-rectangle-in-histogram/									
+193	24			Sum of Subarray Minimums	Link	4				https://leetcode.com/problems/sum-of-subarray-minimums/									
+194	25			Sum of Subarray Ranges	Link	4				https://leetcode.com/problems/sum-of-subarray-ranges/									
+195	26			Maximal Rectangle (2D Grid)	Link	5				https://leetcode.com/problems/maximal-rectangle/									
+196	27		Classic Design Problems	Min Stack (Design a stack with O(1) getMin)	Link	3				https://leetcode.com/problems/min-stack/description/									
+197	28			The Celebrity Problem (Elimination via Stack)	Link	3				https://www.geeksforgeeks.org/problems/the-celebrity-problem/1									
+198	1	Queues	Queue Implementation	Implement Queue using Arrays	Link	1				https://www.geeksforgeeks.org/problems/implement-queue-using-array/1									
+199	2			Implement Queue using Linked List	Link	1				https://www.geeksforgeeks.org/problems/implement-queue-using-linked-list/1									
+200	3			Implement Queue using Stacks	Link	2				https://leetcode.com/problems/implement-queue-using-stacks/									
+201	4			Implement Stack using Queues	Link	2				https://leetcode.com/problems/implement-stack-using-queues/									
+202	5			Reverse First K elements of Queue	Link	2				https://www.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1									
+203	6		Queue Applications	Number of Students Unable to Eat Lunch	Link	2				https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/									
+204	7			First non-repeating character in a stream	Link	3				https://leetcode.com/problems/first-unique-character-in-a-string/									
+205	8		Deque & Sliding Window Max	Sliding Window Maximum	Link	4				https://leetcode.com/problems/sliding-window-maximum/									
+206	9			Longest Continuous Subarray With Abs Diff ? Limit	Link	4				https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/									
+207	10			Constrained Subsequence Sum	Link	5				https://leetcode.com/problems/constrained-subsequence-sum/									
+PHASE 6 - HIERARCHIAL DATA STRUCTURES																			
+208	1	Binary Trees	Traversals & Views (Fundamentals)	Preorder Traversal (Recursive & Iterative)	Link	3				https://leetcode.com/problems/binary-tree-preorder-traversal/									
+209	2			Inorder Traversal (Recursive & Iterative)	Link	3				https://leetcode.com/problems/binary-tree-inorder-traversal/									
+210	3			Postorder Traversal (Recursive & Iterative)	Link	3				https://leetcode.com/problems/binary-tree-postorder-traversal/									
+211	4			Binary Tree Level Order Traversal	Link	4				https://leetcode.com/problems/binary-tree-level-order-traversal/									
+212	5			Binary Tree Zigzag Level Order Traversal	Link	4				https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/									
+213	6			Left / Right View of Binary Tree	Link	4				https://leetcode.com/problems/binary-tree-right-side-view/									
+214	7			Top / Bottom View of Binary Tree	Link	4				https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1									
+215	8			Boundary Traversal of Binary Tree	Link	4				https://www.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1									
+216	9			Diagonal Traversal of Binary Tree	Link	4				https://www.geeksforgeeks.org/problems/diagonal-traversal-of-binary-tree/1									
+217	10			Vertical Order Traversal of a Binary Tree	Link	5				https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/									
+218	11		Tree Properties & Dimensions	Maximum Depth of Binary Tree	Link	3				https://leetcode.com/problems/maximum-depth-of-binary-tree/									
+219	12			Same Tree	Link	3				https://leetcode.com/problems/same-tree/									
+220	13			Invert Binary Tree	Link	3				https://leetcode.com/problems/invert-binary-tree/									
+221	14			Symmetric Tree	Link	4				https://leetcode.com/problems/symmetric-tree/									
+222	15			Maximum Width of Binary Tree	Link	4				https://leetcode.com/problems/maximum-width-of-binary-tree/									
+223	16			Count Complete Tree Nodes	Link	4				https://leetcode.com/problems/count-complete-tree-nodes/									
+224	17			Diameter of Binary Tree	Link	5				https://leetcode.com/problems/diameter-of-binary-tree/									
+225	18			Balanced Binary Tree	Link	5				https://leetcode.com/problems/balanced-binary-tree/									
+226	19		"Paths, Sums & LCA"	Path Sum I	Link	3				https://leetcode.com/problems/path-sum/									
+227	20			Path Sum II	Link	4				https://leetcode.com/problems/path-sum-ii/									
+228	21			Sum Root to Leaf Numbers	Link	4				https://leetcode.com/problems/sum-root-to-leaf-numbers/									
+229	22			Maximum Difference Between Node and Ancestor	Link	4				https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/									
+230	23			Lowest Common Ancestor of a Binary Tree	Link	5				https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/									
+231	24			Binary Tree Maximum Path Sum	Link	5				https://leetcode.com/problems/binary-tree-maximum-path-sum/									
+232	25			Path Sum III	Link	5				https://leetcode.com/problems/path-sum-iii/									
+233	26		Graph-Like Traversals in Trees	Minimum time taken to burn the BT	Link	4				https://www.geeksforgeeks.org/problems/burning-tree/1									
+234	27			All Nodes Distance K in Binary Tree	Link	5				https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/									
+235	28			Step-By-Step Directions From a Binary Tree Node to Another	Link	5				https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another/description/									
+236	29		Structural Modifications & Construction	Merge Two Binary Trees	Link	3				https://leetcode.com/problems/merge-two-binary-trees/									
+237	30			Children Sum Property in a Binary Tree	Link	3				https://www.geeksforgeeks.org/problems/children-sum-parent/1									
+238	31			Construct Binary Tree from Preorder and Inorder Traversal	Link	5				https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/									
+239	32			Construct Binary Tree from Inorder and Postorder Traversal	Link	4				https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/									
+240	33			Flatten Binary Tree to Linked List	Link	4				https://leetcode.com/problems/flatten-binary-tree-to-linked-list/									
+241	34			Serialize and Deserialize Binary Tree	Link	5				https://leetcode.com/problems/serialize-and-deserialize-binary-tree/									
+242	1	Binary Search Trees	Core Properties & Search	Search in a Binary Search Tree	Link	2				https://leetcode.com/problems/search-in-a-binary-search-tree/									
+243	2			Find Minimum/Maximum in BST	Link	2				https://www.geeksforgeeks.org/problems/minimum-element-in-bst/1									
+244	3			Insert into a Binary Search Tree	Link	3				https://leetcode.com/problems/insert-into-a-binary-search-tree/									
+245	4			Floor and Ceil in a BST	Link	3				https://www.geeksforgeeks.org/problems/implementing-ceil-in-bst/1									
+246	5			Inorder Successor in BST	Link	4				https://www.geeksforgeeks.org/problems/inorder-successor-in-bst/1									
+247	6			Lowest Common Ancestor of a Binary Search Tree	Link	4				https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/									
+248	7			Validate Binary Search Tree	Link	5				https://leetcode.com/problems/validate-binary-search-tree/									
+249	8			Kth Smallest Element in a BST	Link	5				https://leetcode.com/problems/kth-smallest-element-in-a-bst/									
+250	9		Standard Modifications & Deletions	Delete Node in a BST	Link	4				https://leetcode.com/problems/delete-node-in-a-bst/									
+251	10			Two Sum IV - Input is a BST	Link	5				https://leetcode.com/problems/two-sum-iv-input-is-a-bst/									
+252	11		Construction & Advanced Operations	Convert Sorted Array to Binary Search Tree	Link	3				https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/									
+253	12			Construct BST from Preorder Traversal	Link	4				https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/									
+254	13			Balance a Binary Search Tree	Link	4				https://leetcode.com/problems/balance-a-binary-search-tree/									
+255	14			Merge Two Balanced Binary Search Trees	Link	4				https://www.geeksforgeeks.org/problems/merge-two-bst-s/1									
+256	15			Recover Binary Search Tree	Link	5				https://leetcode.com/problems/recover-binary-search-tree/									
+257	16			Largest BST in a Binary Tree	Link	5				https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/									
+258	1	Tries	Implementation & String Search	Implement Trie (Prefix Tree)	Link	4				https://leetcode.com/problems/implement-trie-prefix-tree/									
+259	2			Design Add and Search Words Data Structure	Link	4				https://leetcode.com/problems/design-add-and-search-words-data-structure/									
+260	3			Longest Word with All Prefixes	Link	4				https://www.geeksforgeeks.org/problems/find-the-longest-string--170645/1									
+261	4			Number of Distinct Substrings in a String	Link	4				https://www.geeksforgeeks.org/problems/count-of-distinct-substrings/1									
+262	5			Word Search II	Link	5				https://leetcode.com/problems/word-search-ii/									
+263	6		Bitwise Tries (Advanced)	Maximum XOR of Two Numbers in an Array	Link	5				https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/									
+264	7			Maximum XOR With an Element From Array	Link	5				https://leetcode.com/problems/maximum-xor-with-an-element-from-array/									
+PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES																			
+265	1	Hashmaps	Hashmap Fundamentals	Contains Duplicate	Link	1				https://leetcode.com/problems/contains-duplicate/									
+266	2			Valid Anagram (Hashmap Approach)	Link	1				https://leetcode.com/problems/valid-anagram/									
+267	3			Unique Number of Occurrences	Link	1				https://leetcode.com/problems/unique-number-of-occurrences/									
+268	4			Find distinct elements / Find the Frequency	Link	1				https://www.geeksforgeeks.org/problems/find-distinct-elements--130928/1									
+269	5			Two Sum	Link	2				https://leetcode.com/problems/two-sum/									
+270	6			Intersection of Two Arrays	Link	2				https://leetcode.com/problems/intersection-of-two-arrays/									
+271	7			Count Number of Pairs With Absolute Difference K	Link	2				https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/									
+272	8			Design HashMap	Link	3				https://leetcode.com/problems/design-hashmap/									
+273	9		Intermediate Hashmap Problems	Group Anagrams	Link	3				https://leetcode.com/problems/group-anagrams/									
+274	10			Longest Consecutive Sequence	Link	3				https://leetcode.com/problems/longest-consecutive-sequence/									
+275	11			Subarray Sum Equals K	Link	3				https://leetcode.com/problems/subarray-sum-equals-k/									
+276	12			Contiguous Array / Largest subarray with 0 sum	Link	3				https://leetcode.com/problems/contiguous-array/									
+277	13			Count subarrays with given XOR	Link	3				https://www.geeksforgeeks.org/problems/count-subarray-with-given-xor/1									
+278	14			Subarray Sums Divisible by K	Link	3				https://leetcode.com/problems/subarray-sums-divisible-by-k/									
+279	15			Continuous Subarray Sum	Link	3				https://leetcode.com/problems/continuous-subarray-sum/description/									
+280	16		Advanced / Multi Concept	Maximum Size Subarray Sum Equals k	Link	3				https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1									
+281	17			Top K Frequent Elements	Link	3				https://leetcode.com/problems/top-k-frequent-elements/									
+282	18			LRU Cache (Least Recently Used)	Link	4				https://leetcode.com/problems/lru-cache/									
+283	19			LFU Cache (Least Frequently Used)	Link	5				https://leetcode.com/problems/lfu-cache/									
+284	1	Heaps / Priority Queues	Heap Fundamentals	Check if an array represents a min heap	Link	2				https://www.geeksforgeeks.org/problems/does-array-represent-heap4345/1									
+285	2			Convert Min Heap to Max Heap	Link	2				https://www.geeksforgeeks.org/problems/convert-min-heap-to-max-heap-1666385109/1									
+286	3			Implement Min/Max Heap		3													
+287	4		The Top-K Pattern	Last Stone Weight	Link	3				https://leetcode.com/problems/last-stone-weight/									
+288	5			Kth Largest Element in an Array	Link	4				https://leetcode.com/problems/kth-largest-element-in-an-array/									
+289	6			K Closest Points to Origin	Link	4				https://leetcode.com/problems/k-closest-points-to-origin/									
+290	7			Sort a K Sorted Array / Nearly Sorted Algorithm	Link	4				https://www.geeksforgeeks.org/problems/nearly-sorted-1587115620/1									
+291	8			Top K Frequent Elements (Heap Approach)	Link	4				https://leetcode.com/problems/top-k-frequent-elements/									
+292	9		Merging & Combinations	Minimum Cost of Ropes 	Link	4				https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1									
+293	10			Merge K Sorted Lists	Link	5				https://leetcode.com/problems/merge-k-sorted-lists/									
+294	11			Kth Smallest Element in a Sorted Matrix	Link	4				https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/									
+295	12		Advanced / Two-Heaps / Scheduling	Task Scheduler	Link	5				https://leetcode.com/problems/task-scheduler/									
+296	13			Reorganize String	Link	5				https://leetcode.com/problems/reorganize-string/									
+297	14			Minimum Number of Refueling Stops	Link	5				https://leetcode.com/problems/minimum-number-of-refueling-stops/									
+298	15			Find Median from Data Stream	Link	5				https://leetcode.com/problems/find-median-from-data-stream/									
+299	1	Prefix Sum	1d Prefix Sum	Running Sum of 1D Array	Link	1				https://leetcode.com/problems/running-sum-of-1d-array/description/									
+300	2			Find the Highest Altitude	Link	2				https://leetcode.com/problems/range-sum-query-immutable/description/									
+301	3			Find Pivot Index	Link	2				https://leetcode.com/problems/find-pivot-index/									
+302	4			Range Sum Query - Immutable	Link	2				https://leetcode.com/problems/range-sum-query-immutable/									
+303	5			Product of Array Except Self	Link	3				https://leetcode.com/problems/product-of-array-except-self/									
+304	6			Corporate Flight Bookings	Link	4				https://leetcode.com/problems/corporate-flight-bookings/description/									
+305	7			Trapping Rain Water (Prefix Max / Min)	Link	4				https://leetcode.com/problems/trapping-rain-water/									
+306	8		2d Prefix Sum	Range Sum Query 2D - Immutable	Link	3				https://leetcode.com/problems/range-sum-query-2d-immutable/description/									
+307	9			Matrix Block Sum	Link	3				https://leetcode.com/problems/matrix-block-sum/									
+308	10			Maximum Sum of a 2D Subgrid of size K x K	Link	4				https://www.geeksforgeeks.org/problems/coins-of-geekland--141631/1									
+309	1	Two Pointers & Sliding Window	Two Pointers Basics	Move Zeroes (Two Pointer Intution)	Link	1				https://leetcode.com/problems/move-zeroes/									
+310	2			Valid Palindrome (Two Pointers)	Link	1				https://leetcode.com/problems/valid-palindrome/									
+311	3			Two Sum II - Input Array Is Sorted	Link	2				https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/									
+312	4			Sort Colors (Dutch National Flag)	Link	2				https://leetcode.com/problems/sort-colors/									
+313	5			Container With Most Water	Link	3				https://leetcode.com/problems/container-with-most-water/									
+314	6			3Sum	Link	3				https://leetcode.com/problems/3sum/									
+315	7		Fixed Size Slding Window	Maximum Average Subarray I	Link	2				https://leetcode.com/problems/maximum-average-subarray-i/									
+316	8			Max Sum Subarray of size K	Link	2				https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/									
+317	9			Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold	Link	2				https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/									
+318	10			Minimum Consecutive Cards to Pick Up	Link	2				https://leetcode.com/problems/minimum-consecutive-cards-to-pick-up/									
+319	11			Maximum Points You Can Obtain from Cards	Link	3				https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/									
+320	12		Variable Size Sliding Window	Find All Anagrams in a String	Link	3				https://leetcode.com/problems/find-all-anagrams-in-a-string/									
+321	13			Permutation in String	Link	3				https://leetcode.com/problems/permutation-in-string/									
+322	14			Minimum Size Subarray Sum	Link	3				https://leetcode.com/problems/minimum-size-subarray-sum/									
+323	15			Longest Substring Without Repeating Characters	Link	3				https://leetcode.com/problems/longest-substring-without-repeating-characters/									
+324	16			Longest Repeating Character Replacement	Link	3				https://leetcode.com/problems/longest-repeating-character-replacement/									
+325	17			Max Consecutive Ones III	Link	3				https://leetcode.com/problems/max-consecutive-ones-iii/									
+326	18			Fruit Into Baskets	Link	3				https://leetcode.com/problems/fruit-into-baskets/									
+327	19			Maximum Erasure Value	Link	3				https://leetcode.com/problems/maximum-erasure-value/									
+328	20			Number of Substrings Containing All Three Characters	Link	3				https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/									
+329	21		Advanced Sliding Window / Counting / Atmost K	Binary Subarrays With Sum	Link	3				https://leetcode.com/problems/binary-subarrays-with-sum/									
+330	22			Count Number of Nice Subarrays	Link	3				https://leetcode.com/problems/count-number-of-nice-subarrays/									
+331	23			Subarrays with K Different Integers	Link	4				https://leetcode.com/problems/subarrays-with-k-different-integers/									
+332	24			Minimum Window Subsequence	Link	4				https://leetcode.com/problems/minimum-window-subsequence/									
+333	25			Minimum Window Substring	Link	5				https://leetcode.com/problems/minimum-window-substring/									
+334	1	Bit Manipulation	Bit Basics & Properties	K-th Bit is Set or Not	Link	1				https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1									
+335	2			Check if a Number is Odd or Not	Link	1				https://www.geeksforgeeks.org/problems/odd-or-even3618/1									
+336	3			Check If Number Power of 2 or Not	Link	2				https://leetcode.com/problems/power-of-two/									
+337	4			Number Of Even and Odd Bits	Link	2				https://leetcode.com/problems/number-of-even-and-odd-bits/description/									
+338	5			Minimum Bit Flips To Convert Number	Link	3				https://leetcode.com/problems/minimum-bit-flips-to-convert-number/									
+339	6		XOR Tricks	Swap Two Numbers (XOR Trick)	Link	2				https://www.geeksforgeeks.org/problems/swap-two-numbers3844/1									
+340	7			Single Number I	Link	2				https://leetcode.com/problems/single-number/description/									
+341	8			Is Binary Number Multiple of 3	Link	2				https://www.geeksforgeeks.org/problems/is-binary-number-multiple-of-30654/1?page=1&category=Bit%20Magic&sortBy=submissions									
+342	9			Find the repeating and missing number	Link	3				https://leetcode.com/problems/find-missing-and-repeated-values/									
+343	10			Single Number II	Link	4				https://leetcode.com/problems/single-number-ii/									
+344	11			Single Number III	Link	5				https://leetcode.com/problems/single-number-iii/description/									
+345	12		Bit Counting & Advanced	Count Set Bits From 1 to N	Link	4				https://www.geeksforgeeks.org/problems/count-total-set-bits-1587115620/1?page=1&category=Bit%20Magic&sortBy=submissions									
+346	13			Bleak Numbers	Link	4				https://www.geeksforgeeks.org/problems/bleak-numbers1552/1?page=6&category=Bit%20Magic&sortBy=difficulty									
+347	14			Minimum Xor Pair	Link	4				https://www.geeksforgeeks.org/problems/minimum-xor-value-pair/1									
+348	15			Divide Two Integers (Bit Shifting)	Link	4				https://leetcode.com/problems/divide-two-integers/description/									
+PHASE 8 : STANDARD ALGORITHMS																			
+349	1	Greedy	Basics & Array Manipulation	Assign Cookies	Link	1				https://leetcode.com/problems/assign-cookies/									
+350	2			Lemonade Change	Link	2				https://leetcode.com/problems/lemonade-change/									
+351	3			Maximize Sum of Array After K Negations	Link	2				https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/									
+352	4			Shortest Job First	Link	2				https://www.geeksforgeeks.org/problems/shortest-job-first/1									
+353	5			Activity Selection / N Meetings in One Room	Link	2				https://www.geeksforgeeks.org/problems/n-meetings-in-one-room-1587115620/1									
+354	6		Intervals & Scheduling	Merge Intervals (Greedy View)	Link	3				https://leetcode.com/problems/merge-intervals/									
+355	7			Insert Interval	Link	3				https://leetcode.com/problems/insert-interval/									
+356	8			Non-overlapping Intervals	Link	3				https://leetcode.com/problems/non-overlapping-intervals/									
+357	9			Minimum Number of Arrows to Burst Balloons	Link	3				https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/									
+358	10			Job Sequencing Problem	Link	3				https://www.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1									
+359	11			Minimum Platforms required for a railway	Link	3				https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1									
+360	12			Maximum Meetings in One Room	Link	3				https://www.geeksforgeeks.org/problems/maximum-meetings-in-one-room/1									
+361	13			Task Scheduler (Greedy Approach)	Link	3				https://leetcode.com/problems/task-scheduler/									
+362	14		Array & Jump Greedy	Jump Game	Link	3				https://leetcode.com/problems/jump-game/									
+363	15			Valid Parenthesis String	Link	3				https://leetcode.com/problems/valid-parenthesis-string/									
+364	16			Gas Station	Link	3				https://leetcode.com/problems/gas-station/									
+365	17			Jump Game II	Link	3				https://leetcode.com/problems/jump-game-ii/									
+366	18		Advanced Greedy	Minimize the Heights II	Link	4				https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1									
+367	19			Candy	Link	4				https://leetcode.com/problems/candy/description/									
+368	20			Huffman Decoding / Coding	Link	4				https://www.geeksforgeeks.org/problems/huffman-encoding3345/1									
+369	21			Minimum Number of Taps to Open to Water a Garden	Link	4				https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/									
+370	22			Course Schedule III	Link	5				https://leetcode.com/problems/course-schedule-iii/									
+371	1	Graphs	Graphs Fundamentals & Traversals	BFS of Graph	Link	1				https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1									
+372	2			DFS of Graph	Link	1				https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1									
+373	3			Find if Path Exists in Graph	Link	2				https://leetcode.com/problems/find-if-path-exists-in-graph/									
+374	4			Number of Provinces	Link	2				https://leetcode.com/problems/number-of-provinces/									
+375	5			Clone Graph	Link	3				https://leetcode.com/problems/clone-graph/									
+376	6			Is Graph Bipartite?	Link	3				https://leetcode.com/problems/is-graph-bipartite/									
+377	7		Matrix / Grid BFS Problems	Flood Fill	Link	2				https://leetcode.com/problems/flood-fill/									
+378	8			Max Area of Island	Link	2				https://leetcode.com/problems/max-area-of-island/									
+379	9			Number of Islands	Link	3				https://leetcode.com/problems/number-of-islands/									
+380	10			Rotting Oranges	Link	3				https://leetcode.com/problems/rotting-oranges/									
+381	11			01 Matrix / Distance of nearest cell having 1	Link	3				https://www.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1-1587115620/1									
+382	12			Surrounded Regions	Link	3				https://leetcode.com/problems/surrounded-regions/									
+383	13			Number of Enclaves	Link	3				https://leetcode.com/problems/number-of-enclaves/									
+384	14			Shortest Path in Binary Matrix	Link	3				https://leetcode.com/problems/shortest-path-in-binary-matrix/									
+385	15			Swim in Rising Water	Link	4				https://leetcode.com/problems/swim-in-rising-water/									
+386	16			Making A Large Island	Link	4				https://leetcode.com/problems/making-a-large-island/description/									
+387	17		Cycle Detection	Cycle Detection in Undirected Graph	Link	2				https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1									
+388	18			Detect Cycle in a Directed Graph	Link	3				https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1									
+389	19			Find Eventual Safe States	Link	3				https://leetcode.com/problems/find-eventual-safe-states/									
+390	20		Topological Sorting (Kahn's Algorithm)	Topological Sort	Link	2				https://www.geeksforgeeks.org/problems/topological-sort/1									
+391	21			Course Schedule	Link	3				https://leetcode.com/problems/course-schedule/									
+392	22			Course Schedule II	Link	3				https://leetcode.com/problems/course-schedule-ii/									
+393	23			Alien Dictionary	Link	4				https://www.geeksforgeeks.org/problems/alien-dictionary/1									
+394	24			Parallel Courses III	Link	4				https://leetcode.com/problems/parallel-courses-iii/									
+395	25		"Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)"	Shortest Path in Undirected Graph (Unit Weights)	Link	2				https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph-having-unit-distance/1									
+396	26			Shortest Path in DAG	Link	2				https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph/1									
+397	27			Dijkstra's Algorithm	Link	3				https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1									
+398	28			Network Delay Time	Link	3				https://leetcode.com/problems/network-delay-time/									
+399	29			Path With Minimum Effort	Link	3				https://leetcode.com/problems/path-with-minimum-effort/									
+400	30			Cheapest Flights Within K Stops	Link	3				https://leetcode.com/problems/cheapest-flights-within-k-stops/description/									
+401	31			Path with Maximum Probability	Link	3				https://leetcode.com/problems/path-with-maximum-probability/									
+402	32			Bellman-Ford Algorithm	Link	3				https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1									
+403	33			Floyd Warshall Algorithm	Link	3				https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1									
+404	34			Find the City With the Smallest Number of Neighbors	Link	3				https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/									
+405	35			Minimum Multiplications to Reach End	Link	3				https://www.geeksforgeeks.org/problems/minimum-multiplications-to-reach-end/1									
+406	36			Number of Ways to Arrive at Destination	Link	3				https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/									
+407	37		Minimum Spanning Tree (MST)	Minimum Spanning Tree	Link	2				https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1									
+408	38			Prim's Algorithm	Link	3				https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1									
+409	39			Min Cost to Connect All Points (Kruskal)	Link	3				https://leetcode.com/problems/min-cost-to-connect-all-points/									
+410	40		Disjoint Set Union (DSU) / Union Find	Disjoint Set	Link	2				https://www.geeksforgeeks.org/problems/disjoint-set-union-find/1									
+411	41			Number of Operations to Make Network Connected	Link	3				https://leetcode.com/problems/number-of-operations-to-make-network-connected/									
+412	42			Accounts Merge	Link	3				https://leetcode.com/problems/accounts-merge/									
+413	43			Most Stones Removed with Same Row or Column	Link	3				https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/									
+414	44			Redundant Connection	Link	3				https://leetcode.com/problems/redundant-connection/									
+415	45			Evaluate Division	Link	4				https://leetcode.com/problems/evaluate-division/description/									
+416	46			Number of Islands II	Link	4				https://leetcode.com/problems/number-of-islands-ii/									
+417	47		"Bridges, Articulation Points & Strongly Connected Components"	Kosaraju's Algorithm		4													
+418	48			Tarjan's Algorithm / Bridges in Graph	Link	4				https://www.geeksforgeeks.org/problems/bridge-edge-in-graph/1									
+419	49			Articulation Point in Graph	Link	4				https://www.geeksforgeeks.org/problems/articulation-point-1/1									
+420	50			Critical Connections in a Network	Link	4				https://leetcode.com/problems/critical-connections-in-a-network/									
+421	51		Advanced Graphs Problems	Snake and Ladder Problem	Link	3				https://leetcode.com/problems/snakes-and-ladders/									
+422	52			Word Ladder	Link	4				https://leetcode.com/problems/word-ladder/									
+423	53			Reorder Routes to Make All Paths Lead to the City Zero	Link	4				https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/									
+424	54			Word Ladder II	Link	5				https://leetcode.com/problems/word-ladder-ii/									
+425	55			Escape the Spreading Fire	Link	5				https://leetcode.com/problems/escape-the-spreading-fire/									
+PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION																			
+426	1	Backtracking	Subsequence & Subset Fundamentals	Check if subsequence with sum K Exists	Link	2				https://www.geeksforgeeks.org/problems/check-if-there-exists-a-subsequence-with-sum-k/1									
+427	2			Count all subsequences with sum K		2													
+428	3			Subsets / Power Set	Link	3				https://leetcode.com/problems/subsets/									
+429	4			Subsets II (With Duplicates)	Link	3				https://leetcode.com/problems/subsets-ii/									
+430	5			Subset Sums	Link	3				https://www.geeksforgeeks.org/problems/subset-sums2234/1									
+431	6		Combinations	Combination Sum I	Link	3				https://leetcode.com/problems/combination-sum/									
+432	7			Combination Sum II	Link	3				https://leetcode.com/problems/combination-sum-ii/									
+433	8			Combination Sum III	Link	3				https://leetcode.com/problems/combination-sum-iii/									
+434	9			N Digit numbers with digits in increasing order	Link	3				https://www.geeksforgeeks.org/problems/n-digit-numbers-with-digits-in-increasing-order5903/1									
+435	10		Permutations	Permutations II (With Duplicates)	Link	3				https://leetcode.com/problems/permutations-ii/									
+436	11			Letter Combinations of a Phone Number	Link	3				https://leetcode.com/problems/letter-combinations-of-a-phone-number/									
+437	12			Generate Parentheses	Link	3				https://leetcode.com/problems/generate-parentheses/									
+438	13		String BackTracking	Palindrome Partitioning	Link	4				https://leetcode.com/problems/palindrome-partitioning/									
+439	14			Word Break 	Link	4				https://leetcode.com/problems/word-break/									
+440	15			Remove Invalid Parentheses	Link	5				https://leetcode.com/problems/remove-invalid-parentheses/									
+441	16			Expression Add Operators	Link	5				https://leetcode.com/problems/expression-add-operators/									
+442	17		Grid & Maze Backtracking	Rat in a Maze	Link	4				https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1									
+443	18			Word Search	Link	4				https://leetcode.com/problems/word-search/									
+444	19			M-Coloring Problem	Link	4				https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1									
+445	20			N-Queens	Link	5				https://leetcode.com/problems/n-queens/									
+446	21			N-Queens II	Link	5				https://leetcode.com/problems/n-queens-ii/									
+447	22			Sudoku Solver	Link	5				https://leetcode.com/problems/sudoku-solver/									
+448	1	Dynamic Programming	1D DP (Intro to State & Transitions)	Fibonacci Number	Link	1				https://leetcode.com/problems/fibonacci-number/									
+449	2			Climbing Stairs	Link	1				https://leetcode.com/problems/climbing-stairs/									
+450	3			Min Cost Climbing Stairs	Link	2				https://leetcode.com/problems/min-cost-climbing-stairs/									
+451	4			Frog Jump	Link	2				https://leetcode.com/problems/frog-jump/									
+452	5			Frog Jump with K Distances	Link	2				https://leetcode.com/problems/frog-jump-ii/									
+453	6			House Robber	Link	2				https://leetcode.com/problems/house-robber/									
+454	7			House Robber II	Link	3				https://leetcode.com/problems/house-robber-ii/									
+455	8			Decode Ways	Link	3				https://leetcode.com/problems/decode-ways/									
+456	9		2D Grids & Paths	Unique Paths	Link	2				https://leetcode.com/problems/unique-paths/									
+457	10			Unique Paths II	Link	3				https://leetcode.com/problems/unique-paths-ii/									
+458	11			Minimum Path Sum	Link	3				https://leetcode.com/problems/minimum-path-sum/									
+459	12			Triangle	Link	3				https://leetcode.com/problems/triangle/									
+460	13			Minimum Falling Path Sum	Link	3				https://leetcode.com/problems/minimum-falling-path-sum/									
+461	14			Dungeon Game	Link	4				https://leetcode.com/problems/dungeon-game/									
+462	15			Cherry Pickup II / Ninja and his Friends	Link	4				https://leetcode.com/problems/cherry-pickup-ii/									
+463	16		0/1 Knapsack & Subsets	Subset Sum Problem	Link	2				https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1									
+464	17			Partition Equal Subset Sum	Link	3				https://leetcode.com/problems/partition-equal-subset-sum/									
+465	18			Count Subsets with Sum K	Link	3				https://www.naukri.com/code360/problems/count-subsets-with-sum-k_3952532									
+466	19			Target Sum	Link	3				https://www.geeksforgeeks.org/problems/target-sum-1626326450/1									
+467	20			Count Partitions with Given Difference	Link	3				https://www.geeksforgeeks.org/problems/partitions-with-given-difference/1									
+468	21			0/1 Knapsack Problem	Link	3				https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1									
+469	22			Partition Array Into Two Arrays to Minimize Sum Difference	Link	4				https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/									
+470	23			Last Stone Weight II	Link	4				https://leetcode.com/problems/last-stone-weight-ii/									
+471	24		Unbounded Knapsack	Rod Cutting Problem	Link	3				https://www.geeksforgeeks.org/problems/rod-cutting0840/1									
+472	25			Coin Change	Link	3				https://leetcode.com/problems/coin-change/									
+473	26			Coin Change II	Link	3				https://leetcode.com/problems/coin-change-ii/									
+474	27			Perfect Squares	Link	3				https://leetcode.com/problems/perfect-squares/									
+475	28		DP on Strings (LCS & Edit Distance Patterns)	Longest Common Subsequence	Link	3				https://leetcode.com/problems/longest-common-subsequence/									
+476	29			Print Longest Common Subsequence	Link	3				https://www.geeksforgeeks.org/problems/print-all-lcs-sequences3413/1									
+477	30			Longest Common Substring	Link	3				https://www.geeksforgeeks.org/problems/longest-common-substring1452/1									
+478	31			Longest Palindromic Subsequence	Link	3				https://leetcode.com/problems/longest-palindromic-subsequence/									
+479	32			Minimum Insertions to Make String Palindrome	Link	3				https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/									
+480	33			Delete Operation for Two Strings	Link	3				https://leetcode.com/problems/delete-operation-for-two-strings/									
+481	34			Shortest Common Supersequence	Link	4				https://leetcode.com/problems/shortest-common-supersequence/description/									
+482	35			Distinct Subsequences	Link	4				https://leetcode.com/problems/distinct-subsequences/									
+483	36			Edit Distance	Link	4				https://leetcode.com/problems/edit-distance/									
+484	37			Wildcard Matching	Link	4				https://leetcode.com/problems/wildcard-matching/									
+485	38			Regular Expression Matching	Link	5				https://leetcode.com/problems/regular-expression-matching/									
+486	39		DP on Stocks	Best Time to Buy and Sell Stock	Link	1				https://leetcode.com/problems/best-time-to-buy-and-sell-stock/									
+487	40			Best Time to Buy and Sell Stock II	Link	2				https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/									
+488	41			Best Time to Buy and Sell Stock with Cooldown	Link	2				https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/									
+489	42			Best Time to Buy and Sell Stock with Transaction Fee	Link	3				https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/									
+490	43			Best Time to Buy and Sell Stock III	Link	4				https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/									
+491	44			Best Time to Buy and Sell Stock IV	Link	4				https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/									
+492	45		Longest Increasing Subsequence (LIS)	Longest Increasing Subsequence	Link	3				https://leetcode.com/problems/longest-increasing-subsequence/									
+493	46			Print Longest Increasing Subsequence	Link	3				https://www.geeksforgeeks.org/problems/printing-longest-increasing-subsequence/1									
+494	47			Largest Divisible Subset	Link	3				https://leetcode.com/problems/largest-divisible-subset/									
+495	48			Longest String Chain	Link	3				https://leetcode.com/problems/longest-string-chain/									
+496	49			Longest Bitonic Subsequence	Link	4				https://www.geeksforgeeks.org/problems/longest-bitonic-subsequence0824/1									
+497	50			Number of Longest Increasing Subsequences	Link	4				https://leetcode.com/problems/number-of-longest-increasing-subsequence/description/									
+498	51			Russian Doll Envelopes	Link	5				https://leetcode.com/problems/russian-doll-envelopes/									
+499	52		Partition DP & Matrix Chain Multiplication (MCM)	Matrix Chain Multiplication	Link	4				https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1									
+500	53			Minimum Cost to Cut a Stick	Link	4				https://leetcode.com/problems/minimum-cost-to-cut-a-stick/									
+501	54			Burst Balloons	Link	5				https://leetcode.com/problems/burst-balloons/									
+502	55			Palindrome Partitioning II	Link	5				https://leetcode.com/problems/palindrome-partitioning-ii/									
+																			
+																			
+																			
+		Sheet created by Divya Musahib 																	
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
